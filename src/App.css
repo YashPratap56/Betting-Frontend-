@@ -1,0 +1,157 @@
+/* Layout */
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.25rem 3rem;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.container {
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Header */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(8px);
+  background: rgba(36, 36, 36, 0.6);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0.5rem;
+}
+.brand {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.nav {
+  display: flex;
+  gap: 1rem;
+}
+.nav a {
+  color: inherit;
+  opacity: 0.9;
+}
+.nav a:hover {
+  opacity: 1;
+}
+
+/* Sections */
+section {
+  scroll-margin-top: 80px;
+}
+.section-title {
+  font-size: 2rem;
+  margin: 0 0 1rem 0;
+}
+.section-subtitle {
+  color: #888;
+  margin: 0 0 2rem 0;
+}
+
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr;
+  gap: 1.5rem;
+  align-items: center;
+  text-align: center;
+  padding-top: 2rem;
+}
+.hero h1 {
+  font-size: 3rem;
+  margin: 0.25rem 0;
+}
+.hero .tagline {
+  font-size: 1.125rem;
+  color: #b5b5b5;
+}
+.hero-cta {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+.btn {
+  padding: 0.7rem 1.1rem;
+  border-radius: 10px;
+  border: 1px solid #2f2f2f;
+  background: #1a1a1a;
+}
+.btn.primary {
+  border-color: #646cff;
+}
+
+/* Projects */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+.card {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 14px;
+  padding: 1rem;
+}
+.card h3 {
+  margin: 0 0 0.5rem 0;
+}
+.card p {
+  margin: 0 0 0.75rem 0;
+  color: #b5b5b5;
+}
+.card .links {
+  display: flex;
+  gap: 0.75rem;
+}
+
+/* Skills */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.skill {
+  padding: 0.4rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 0.95rem;
+}
+
+/* Contact */
+.contact {
+  display: grid;
+  gap: 0.75rem;
+}
+.contact a {
+  color: #9aa7ff;
+}
+
+/* Footer */
+footer {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  color: #9a9a9a;
+  font-size: 0.95rem;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .hero h1 {
+    font-size: 2.25rem;
+  }
+}
